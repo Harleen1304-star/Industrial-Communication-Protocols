@@ -56,7 +56,7 @@ This project was an important learning experience for me. It helped me connect w
 
 ### Siemens S7-1200 PLC Hardware
 
-![Siemens S7-1200 PLC Hardware] <img width="4096" height="3072" alt="Hardware picture" src="https://github.com/user-attachments/assets/6ab16e83-fa5c-46c2-b0ab-68c282cc92cc" />
+<img width="409" height="307" alt="Hardware picture" src="https://github.com/user-attachments/assets/6ab16e83-fa5c-46c2-b0ab-68c282cc92cc" />
 
 ### Siemens TIA Portal V19
 ![TIA Portal] 
