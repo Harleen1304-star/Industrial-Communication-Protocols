@@ -59,7 +59,11 @@ This project was an important learning experience for me. It helped me connect w
 <img width="409" height="307" alt="Hardware picture" src="https://github.com/user-attachments/assets/6ab16e83-fa5c-46c2-b0ab-68c282cc92cc" />
 
 ### Siemens TIA Portal V19
-![TIA Portal] 
+
+<img width="409" height="307" alt="Software picture" src="https://github.com/user-attachments/assets/8e736682-90a9-47f0-8617-0bbd1bfa2071" />
+
 
 ### Honors Presentation
-![Honors Presentation](images/network-connection.jpg)
+
+<img width="571" height="428" alt="Honors Presentation" src="https://github.com/user-attachments/assets/1b5f9b72-2878-4668-b973-ce6245641790" />
+
