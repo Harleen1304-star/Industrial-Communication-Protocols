@@ -1,15 +1,12 @@
 # Industrial-Communication-Protocols
 
-# Industrial Communication Protocols
-### Fall 2025 – Honors Project
-
 ## Project Overview
 
 During Fall 2025, I completed an honors presentation on **Industrial Communication Protocols**. The objective was to research and understand how industrial communication protocols work and how devices from different manufacturers communicate and exchange data in industrial environments.
 
 This was my first PLC (Programmable Logic Controller) course, so everything was new to me. Throughout the semester, I learned PLC fundamentals, how they are used in industrial applications, and how to program them using ladder logic.
 
-I also became familiar with two major PLC manufacturers:
+I also became familiar with:
 
 - **Rockwell Automation (Allen-Bradley):** Widely used in the United States.
 - **Siemens:** Widely used internationally.
