@@ -51,3 +51,15 @@ Through this project, I gained knowledge and experience in:
 ## Conclusion
 
 This project was an important learning experience for me. It helped me connect what I learned in computer networking with industrial automation. Even though everything was new at first, I learned that practice, research, and consistency can help me improve and overcome challenges.
+
+## Project Pictures
+
+### Siemens S7-1200 PLC Hardware
+
+![Siemens S7-1200 PLC Hardware] <img width="4096" height="3072" alt="Hardware picture" src="https://github.com/user-attachments/assets/6ab16e83-fa5c-46c2-b0ab-68c282cc92cc" />
+
+### Siemens TIA Portal V19
+![TIA Portal] 
+
+### Honors Presentation
+![Honors Presentation](images/network-connection.jpg)
