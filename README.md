@@ -30,25 +30,22 @@ Connecting my previous networking knowledge with PLCs helped me better understan
 
 ## Challenges
 
-One challenge I faced was using **Siemens TIA Portal V19** for the first time. I spent several weeks watching tutorials and learning how to use the software. I also had to learn how to connect the cables, understand the hardware, set up IP addresses, and configure the network.
+One challenge I faced was using **Siemens TIA Portal V19** for the first time. I spent several weeks watching tutorials and learning how to use the software. I also had to learn how to connect the Ethernet cable to the **industrial Ethernet switch**, understand the **Siemens S7-1200 PLC hardware**, set up IP addresses, and configure the network.
 
 At first, it was very difficult. There were moments when I thought this was not for me. But I kept practicing, doing research, watching videos, and spending extra hours learning.
 
-With time, I started to understand how everything worked. One of my happiest moments was finally connecting my computer to the physical PLC and seeing the PLC lights flashing. I knew I had finally made it work!
-
-Today, some of these things may seem easy, but at that time, they felt almost impossible because everything was new to me. This experience taught me that with patience, practice, and hard work, I can learn new things and overcome challenges.
+With time, I started to understand how everything worked. One of my happiest moments was finally connecting my computer to the physical S7-1200 PLC hardware and seeing flashing. I knew I had finally made it work!
 
 ## What I Learned
 
 Through this project, I gained knowledge and experience in:
 
-- PLC fundamentals and industrial applications.
 - Ladder logic programming.
 - Siemens TIA Portal V19.
-- Industrial communication protocols.
 - PROFINET, PROFIBUS, and EtherNet/IP.
 - OSI model and IP addressing.
-- Connecting a computer to physical PLC hardware.
+- Connecting a computer to physical S7-1200 PLC hardware.
+- Siemens Industrial Ethernet Switch
 - Basic industrial networking and troubleshooting.
 
 ## Conclusion
