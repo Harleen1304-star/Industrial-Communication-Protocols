@@ -65,5 +65,5 @@ This project was an important learning experience for me. It helped me connect w
 
 ### Honors Presentation
 
-<img width="571" height="428" alt="Honors Presentation" src="https://github.com/user-attachments/assets/1b5f9b72-2878-4668-b973-ce6245641790" />
+<img width="471" height="328" alt="Honors Presentation" src="https://github.com/user-attachments/assets/1b5f9b72-2878-4668-b973-ce6245641790" />
 
